@@ -1,23 +1,25 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+/** @format */
+
+import { useState } from "react";
+import reactLogo from "./assets/react.svg";
+import viteLogo from "./assets/vite.svg";
+import heroImg from "./assets/hero.png";
+import "./App.css";
 
 function App() {
   // ДЕКЛАРАТИВНЫЙ СТИЛЬ: объявляем состояние count и функцию setCount
   // React сам управляет тем, когда и как обновлять DOM
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   // ДЕКЛАРАТИВНЫЙ СТИЛЬ: объявляем значение currentYear
   // React автоматически перерендерит компонент при необходимости
-  const currentYear = new Date().getFullYear()
+  const currentYear = new Date().getFullYear();
 
   return (
     <>
       <section id="center">
         <div className="hero">
-          {/* ДЕКЛАРАТИВНЫЙ СТИЛЬ: описываем, как должен выглядеть UI, а не как его создать */}свc d
+          {/* ДЕКЛАРАТИВНЫЙ СТИЛЬ: описываем, как должен выглядеть UI, а не как его создать */}
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
           <img src={viteLogo} className="vite" alt="Vite logo" />
@@ -60,7 +62,13 @@ function App() {
                 Learn more
               </a>
               {/* ДЕКЛАРАТИВНЫЙ СТИЛЬ: просто описываем, что нужно отобразить год */}
-              <div style={{ fontSize: '0.8rem', color: '#666', marginTop: '0.5rem' }}>
+              <div
+                style={{
+                  fontSize: "0.8rem",
+                  color: "#666",
+                  marginTop: "0.5rem",
+                }}
+              >
                 © {currentYear}
               </div>
             </li>
@@ -128,7 +136,7 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
